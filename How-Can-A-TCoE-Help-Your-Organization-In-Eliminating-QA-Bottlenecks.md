@@ -29,8 +29,7 @@ Although it is advised to implement testing in the early stages of development, 
 
 Restructuring the QA team to adopt Agile and DevOps methodologies can help in continuous testing thereby helping to build the product at a faster rate. While aligning the testing activity with DevOps test automation activities should also be integrated into the CI/CD pipeline. 
 
-**Conclusion:
-**
+**Conclusion**
 
 A TCoE can help in a number of ways as it optimizes application quality and performance by improving alignment between the business and IT teams. In the above article, we saw how can TCoE help in increasing QA efficiency and removing bottlenecks in the QA process by implementing the best tools and technologies for the QA process. 
 
