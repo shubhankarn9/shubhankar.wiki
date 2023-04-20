@@ -1,5 +1,4 @@
-![](https://ibb.co/rHJTxrs)
-
+![a](https://imgtr.ee/images/2023/04/20/0xiKL.jpg)
 Agile development methodology is widely used by software development teams to build products in an iterative and incremental manner. To ensure that the software is delivered on time and with high quality, testing plays a crucial role in the Agile development process. However, manual testing can be time-consuming, error-prone, and repetitive, which can lead to delays and increased costs. Test automation is a solution to these challenges, as it can help automate the testing process, increase efficiency, and reduce the time and cost of testing. In this article, we will provide an introduction to test automation in Agile development, including its benefits, challenges, and best practices. 
 
 
