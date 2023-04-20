@@ -3,7 +3,7 @@
 Agile development methodology is widely used by software development teams to build products in an iterative and incremental manner. To ensure that the software is delivered on time and with high quality, testing plays a crucial role in the Agile development process. However, manual testing can be time-consuming, error-prone, and repetitive, which can lead to delays and increased costs. Test automation is a solution to these challenges, as it can help automate the testing process, increase efficiency, and reduce the time and cost of testing. In this article, we will provide an introduction to test automation in Agile development, including its benefits, challenges, and best practices. 
 
 
-# **What is Automation Testing in Agile? **
+# **What is Automation Testing in Agile?**
 
 Automation testing in Agile is a process of using software tools to execute automated tests during the software development life cycle (SDLC) of an Agile project. The main goal of automation testing in Agile is to speed up the testing process, increase efficiency, and reduce the cost of testing while maintaining the quality of the software product. 
 
@@ -11,7 +11,7 @@ In Agile development, the software is built incrementally, and it is delivered i
 
 Automation testing in Agile can be used for various types of testing, including functional testing, regression testing, performance testing, and security testing. It involves using automation testing tools to create test scripts, which can be executed automatically, often as part of a continuous integration and continuous delivery (CI/CD) pipeline. Automated tests can be run repeatedly and can be integrated into the development process, allowing defects to be detected and fixed early, which reduces the cost of fixing defects later in the SDLC. 
 
-# **How Do You Implement Test Automation in Agile? **
+# **How Do You Implement Test Automation in Agile?**
 
 Implementing test automation in Agile involves several steps, which include: 
 
@@ -46,7 +46,7 @@ There are several automation techniques that can be used in Agile development, i
 
 **Model-based testing:** Model-based testing involves creating a model of software, which can be used to generate test cases automatically. This technique is useful for testing complex software systems. 
 
-# **When Should Test Automation Not Be Used in Agile? **
+# **When Should Test Automation Not Be Used in Agile?**
 
 While test automation can be a valuable tool in Agile development, there are certain situations where it may not be the best approach. Here are some scenarios where test automation may not be suitable: 
 
@@ -64,29 +64,29 @@ While test automation can be a valuable tool in Agile development, there are cer
 
 Sure, here is a table summarizing the pros and cons of test automation in Agile development: 
 
-**Pros **
+**Pros**
 
-Faster feedback: Test automation can provide quicker feedback on the quality of the software being developed. This allows Agile teams to identify and address issues earlier in the development cycle, reducing the risk of defects and the time required to fix them. 
+**Faster feedback:** Test automation can provide quicker feedback on the quality of the software being developed. This allows Agile teams to identify and address issues earlier in the development cycle, reducing the risk of defects and the time required to fix them. 
 
-Improved accuracy: Test automation helps eliminate the human error that can occur when manual testing is used. Automated tests can be run repeatedly without error, ensuring the same level of accuracy every time. 
+**Improved accuracy:** Test automation helps eliminate the human error that can occur when manual testing is used. Automated tests can be run repeatedly without error, ensuring the same level of accuracy every time. 
 
-Better coverage: Automated testing can test a larger number of scenarios, including edge cases and boundary conditions, which may be impractical or impossible to test manually. 
+**Better coverage:** Automated testing can test a larger number of scenarios, including edge cases and boundary conditions, which may be impractical or impossible to test manually. 
 
-Increased efficiency: Automated testing can help teams to save time and resources by reducing the time and effort required for manual testing. 
+**Increased efficiency:** Automated testing can help teams to save time and resources by reducing the time and effort required for manual testing. 
 
-Consistency: Automated tests provide consistent results, which can be useful for regression testing or comparing results over time. 
+**Consistency:** Automated tests provide consistent results, which can be useful for regression testing or comparing results over time. 
 
-**Cons **
+**Cons**
 
-Initial investment: Developing and maintaining automated tests requires significant upfront investment in terms of time, effort, and resources. 
+**Initial investment:** Developing and maintaining automated tests requires significant upfront investment in terms of time, effort, and resources. 
 
-High learning curve: Test automation can be complex and requires specialized skills and knowledge to create and maintain effective tests. This can be a challenge for teams with limited expertise in automation. 
+**High learning curve:** Test automation can be complex and requires specialized skills and knowledge to create and maintain effective tests. This can be a challenge for teams with limited expertise in automation. 
 
-Maintenance: Automated tests require ongoing maintenance and updates to ensure they remain relevant and effective. This can be time-consuming and may require additional resources. 
+**Maintenance:** Automated tests require ongoing maintenance and updates to ensure they remain relevant and effective. This can be time-consuming and may require additional resources. 
 
-Limited human insight: Automated testing can only test what has been programmed to test and cannot replicate the creative thinking and analysis that human testers can bring to the testing process. 
+**Limited human insight:** Automated testing can only test what has been programmed to test and cannot replicate the creative thinking and analysis that human testers can bring to the testing process. 
 
-False positives and negatives: Automated tests can sometimes generate false positives or negatives, which can lead to wasted time and effort in investigating and addressing issues that may not exist. 
+**False positives and negatives:** Automated tests can sometimes generate false positives or negatives, which can lead to wasted time and effort in investigating and addressing issues that may not exist. 
 
 # **Conclusion**
 
